@@ -8,6 +8,7 @@ import { CoverGrid } from '@/components/viz/CoverGrid';
 import { WallShelf } from '@/components/viz/WallShelf';
 import { MosaicGrid } from '@/components/viz/MosaicGrid';
 import { ScatterDrift } from '@/components/viz/ScatterDrift';
+import { CharmSheet } from '@/components/viz/CharmSheet';
 import { ExportSurface } from '@/components/export/ExportSurface';
 import { LiteracyBanner } from '@/components/social/LiteracyBanner';
 import { PledgeModal } from '@/components/social/PledgeModal';
@@ -27,6 +28,7 @@ const VIZ_MODES: { id: VizMode; label: string; icon: string }[] = [
   { id: 'wall',    label: 'Wall Shelf',   icon: '🪟' },
   { id: 'mosaic',  label: 'Mosaic',       icon: '◼️' },
   { id: 'scatter', label: 'Spiral Drift', icon: '🌀' },
+  { id: 'charms',  label: 'Mini Books',   icon: '🔖' },
 ];
 
 export default function LibraryPage() {
@@ -217,7 +219,7 @@ export default function LibraryPage() {
               </button>
             </div>
           )}
-          {!isEmpty && (
+          {!isEmpty && vizMode !== 'charms' && (
             <>
               <button
                 onClick={() => setShowEmbed(true)}
@@ -495,6 +497,9 @@ export default function LibraryPage() {
                 showOpenAccess={showOpenAccess}
                 onBookSelect={handleBookSelect}
               />
+            )}
+            {vizMode === 'charms' && (
+              <CharmSheet shelves={displayShelves} />
             )}
           </>
         )}

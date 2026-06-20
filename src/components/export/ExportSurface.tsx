@@ -27,6 +27,7 @@ const VIZ_LABELS: Record<VizMode, string> = {
   mosaic: 'Mosaic',
   wall: 'Wall',
   scatter: 'Spiral Drift',
+  charms: 'Mini Books',
 };
 
 export function ExportSurface({ shelves, ratio, vizMode: initialVizMode = 'stack' }: ExportSurfaceProps) {

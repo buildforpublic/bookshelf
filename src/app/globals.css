@@ -28,3 +28,36 @@ body {
   background-color: #ffffff;
   color: #000000;
 }
+
+/* ── Mini Books charm sheet: print only the A4 sheet, at true size ── */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .charm-print-area,
+  .charm-print-area * {
+    visibility: visible;
+  }
+  .charm-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: auto !important;
+    max-width: none !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .charm-no-print {
+    display: none !important;
+  }
+  /* Keep cover artwork in print output */
+  .charm-print-area img {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
