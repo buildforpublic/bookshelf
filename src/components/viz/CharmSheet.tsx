@@ -240,7 +240,7 @@ function SampleGallery() {
       className="charm-no-print"
       style={{
         display: 'flex', flexDirection: 'column', gap: 16,
-        marginTop: 8, paddingTop: 20, borderTop: '2px solid #000',
+        marginBottom: 8, paddingBottom: 20, borderBottom: '2px solid #000',
       }}
     >
       <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
@@ -251,6 +251,27 @@ function SampleGallery() {
           Each printed strip folds into a real, tiny 3D book — perfect as a keychain or charm.
         </span>
       </div>
+
+      {/* Demo video — finished keychain with a mini NFC tag inside */}
+      <figure style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'flex-start' }}>
+        <video
+          src="/samples/charm-nfc-demo.mp4"
+          poster="/samples/charm-nfc-poster.webp"
+          controls
+          loop
+          muted
+          playsInline
+          preload="none"
+          style={{
+            width: '100%', maxWidth: 280, aspectRatio: '9 / 16',
+            objectFit: 'cover', border: '2px solid #000', borderRadius: 6,
+            boxShadow: '3px 3px 0px #000', display: 'block', background: '#f5f5f4',
+          }}
+        />
+        <figcaption style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12, color: '#57534e', lineHeight: 1.35, maxWidth: 280 }}>
+          This one hides a mini NFC tag inside the spine — tap your phone and it can open the book&apos;s page, your library, anything.
+        </figcaption>
+      </figure>
 
       {/* Sample photos */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 14 }}>
@@ -308,6 +329,18 @@ function SampleGallery() {
           </li>
         ))}
       </ol>
+
+      {/* Optional NFC tip */}
+      <div style={{
+        display: 'flex', gap: 10, alignItems: 'flex-start',
+        border: '2px dashed #000', borderRadius: 6, padding: '10px 12px', background: '#fffce5',
+      }}>
+        <span style={{ fontSize: 18, lineHeight: 1.2 }}>📡</span>
+        <span style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12.5, color: '#57534e', lineHeight: 1.4 }}>
+          <strong style={{ color: '#000' }}>Optional — go smart:</strong> tuck a mini NFC tag inside the spine before you fold (see the video above).
+          Program it to open the book&apos;s page, a review, or your whole library — then a phone tap brings the charm to life.
+        </span>
+      </div>
     </div>
   );
 }
@@ -392,6 +425,9 @@ export function CharmSheet({ shelves }: CharmSheetProps) {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+      {/* ── End-result samples + assembly tutorial (shown first) ── */}
+      <SampleGallery />
+
       {/* ── Control bar ── */}
       <div
         className="charm-no-print"
@@ -500,9 +536,6 @@ export function CharmSheet({ shelves }: CharmSheetProps) {
           )}
         </div>
       </div>
-
-      {/* ── End-result samples + assembly tutorial ── */}
-      <SampleGallery />
     </div>
   );
 }
