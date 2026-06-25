@@ -218,6 +218,100 @@ function PickerTile({ book, selected, onToggle }: { book: Book; selected: boolea
   );
 }
 
+// Finished-charm sample photos + a quick assembly tutorial. Pure reference,
+// hidden from print. Shows people what the printed sheet becomes IRL.
+const SAMPLES: { src: string; caption: string }[] = [
+  { src: '/samples/charm-printed-sheet.webp', caption: 'Print the sheet on a home printer, then cut each cover out.' },
+  { src: '/samples/charm-in-hand.webp', caption: 'Folded into tiny 3D books — about 1 inch tall.' },
+  { src: '/samples/charm-keychain.webp', caption: 'Add a jump ring + keychain and you have a charm.' },
+  { src: '/samples/charm-on-laptop.webp', caption: 'A whole shelf of your reads, in your pocket.' },
+];
+
+const STEPS: { emoji: string; title: string; body: string }[] = [
+  { emoji: '🖨', title: 'Print', body: 'Print the A4 sheet at 100% scale (no “fit to page”). Thicker paper or a quick laminate makes sturdier charms.' },
+  { emoji: '✂️', title: 'Cut', body: 'Cut out each [ back · spine · front ] strip along the grey outline. Keep the dashed lines — those are your folds.' },
+  { emoji: '🧱', title: 'Add thickness', body: 'Stack a sliver of foam double-sided tape, polymer clay, or a few layers of cardstock as the “pages”, then wrap the strip around it.' },
+  { emoji: '🔑', title: 'Finish', body: 'Fold front + back over the core and glue. Add a jump ring through the spine for a keychain, necklace, or zipper charm.' },
+];
+
+function SampleGallery() {
+  return (
+    <div
+      className="charm-no-print"
+      style={{
+        display: 'flex', flexDirection: 'column', gap: 16,
+        marginTop: 8, paddingTop: 20, borderTop: '2px solid #000',
+      }}
+    >
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 18, color: '#000' }}>
+          What you&apos;ll make 📚
+        </span>
+        <span style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 13, color: '#666' }}>
+          Each printed strip folds into a real, tiny 3D book — perfect as a keychain or charm.
+        </span>
+      </div>
+
+      {/* Sample photos */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 14 }}>
+        {SAMPLES.map((s) => (
+          <figure key={s.src} style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <img
+              src={s.src}
+              alt={s.caption}
+              loading="lazy"
+              style={{
+                width: '100%', aspectRatio: '3 / 4', objectFit: 'cover',
+                border: '2px solid #000', borderRadius: 6,
+                boxShadow: '3px 3px 0px #000', display: 'block', background: '#f5f5f4',
+              }}
+            />
+            <figcaption style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12, color: '#57534e', lineHeight: 1.35 }}>
+              {s.caption}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+
+      {/* Assembly steps */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginTop: 4 }}>
+        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 18, color: '#000' }}>
+          How to assemble 🛠
+        </span>
+      </div>
+      <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12, counterReset: 'step' }}>
+        {STEPS.map((step, i) => (
+          <li
+            key={step.title}
+            style={{
+              display: 'flex', gap: 10, alignItems: 'flex-start',
+              border: '2px solid #000', borderRadius: 6, padding: '10px 12px',
+              background: '#fff', boxShadow: '2px 2px 0px #000',
+            }}
+          >
+            <span style={{
+              flexShrink: 0, width: 26, height: 26, borderRadius: '50%',
+              background: '#000', color: '#fff200',
+              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 14, lineHeight: 1,
+            }}>
+              {i + 1}
+            </span>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+              <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 14, color: '#000' }}>
+                {step.emoji} {step.title}
+              </span>
+              <span style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12.5, color: '#57534e', lineHeight: 1.4 }}>
+                {step.body}
+              </span>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
 const btnStyle = (active?: boolean): React.CSSProperties => ({
   fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 13,
   border: '2px solid #000', padding: '4px 12px', cursor: 'pointer',
@@ -406,6 +500,9 @@ export function CharmSheet({ shelves }: CharmSheetProps) {
           )}
         </div>
       </div>
+
+      {/* ── End-result samples + assembly tutorial ── */}
+      <SampleGallery />
     </div>
   );
 }
