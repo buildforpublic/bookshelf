@@ -252,27 +252,6 @@ function SampleGallery() {
         </span>
       </div>
 
-      {/* Demo video — finished keychain with a mini NFC tag inside */}
-      <figure style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'flex-start' }}>
-        <video
-          src="/samples/charm-nfc-demo.mp4"
-          poster="/samples/charm-nfc-poster.webp"
-          controls
-          loop
-          muted
-          playsInline
-          preload="none"
-          style={{
-            width: '100%', maxWidth: 280, aspectRatio: '9 / 16',
-            objectFit: 'cover', border: '2px solid #000', borderRadius: 6,
-            boxShadow: '3px 3px 0px #000', display: 'block', background: '#f5f5f4',
-          }}
-        />
-        <figcaption style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12, color: '#57534e', lineHeight: 1.35, maxWidth: 280 }}>
-          This one hides a mini NFC tag inside the spine — tap your phone and it can open the book&apos;s page, your library, anything.
-        </figcaption>
-      </figure>
-
       {/* Sample photos */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 14 }}>
         {SAMPLES.map((s) => (
@@ -337,10 +316,32 @@ function SampleGallery() {
       }}>
         <span style={{ fontSize: 18, lineHeight: 1.2 }}>📡</span>
         <span style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12.5, color: '#57534e', lineHeight: 1.4 }}>
-          <strong style={{ color: '#000' }}>Optional — go smart:</strong> tuck a mini NFC tag inside the spine before you fold (see the video above).
+          <strong style={{ color: '#000' }}>Optional — go smart:</strong> tuck a mini NFC tag inside the spine before you fold (see the video below).
           Program it to open the book&apos;s page, a review, or your whole library — then a phone tap brings the charm to life.
         </span>
       </div>
+
+      {/* Demo video — finished keychain with a mini NFC tag inside */}
+      <figure style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'center', marginTop: 4 }}>
+        <video
+          src="/samples/charm-nfc-demo.mp4"
+          poster="/samples/charm-nfc-poster.webp"
+          controls
+          loop
+          muted
+          playsInline
+          preload="none"
+          style={{
+            height: '80vh', maxHeight: 760, width: 'auto', maxWidth: '100%',
+            aspectRatio: '9 / 16', objectFit: 'cover',
+            border: '2px solid #000', borderRadius: 8,
+            boxShadow: '4px 4px 0px #000', display: 'block', background: '#f5f5f4',
+          }}
+        />
+        <figcaption style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 13, color: '#57534e', lineHeight: 1.4, textAlign: 'center', maxWidth: 460 }}>
+          This one hides a mini NFC tag inside the spine — tap your phone and it can open the book&apos;s page, your library, anything.
+        </figcaption>
+      </figure>
     </div>
   );
 }
