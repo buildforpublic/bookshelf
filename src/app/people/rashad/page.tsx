@@ -16,10 +16,13 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, url: PAGE_URL, images: ['/preview-grid.png'], type: 'profile' },
 }
 
+const CASE = {"project": "Bookshelf", "title": "Turning a reading list into a poster you'd actually want to share", "tagline": "A free, open-source tool that turns your Hardcover or Goodreads library into a shareable poster (grid, stack or mosaic), with a quiet reminder that 773 million adults can't read.", "url": "https://www.mfrashad.com/projects/bookshelf", "image": "https://www.mfrashad.com/case-studies/bookshelf/thumb.webp"}
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
   url: PAGE_URL,
+  relatedLink: [CASE.url, 'https://www.mfrashad.com/projects'],
   mainEntity: {
     '@type': 'Person',
     '@id': 'https://www.mfrashad.com/#person',
@@ -65,6 +68,18 @@ export default function RashadPage() {
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 40, lineHeight: 1.1, marginBottom: 8 }}>Muhammad Fathy Rashad</h1>
         <p style={{ marginBottom: 24, opacity: 0.6, fontSize: 14 }}>AI engineer · Startup founder · Reader</p>
         <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster.</p>
+        <a
+          href={CASE.url}
+          style={{ display: 'block', marginBottom: 24, border: '2px solid #000', boxShadow: '3px 3px 0px #000', color: '#000', textDecoration: 'none', background: '#fff' }}
+        >
+          <img src={CASE.image} alt={CASE.title} width={1200} height={750} loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
+          <span style={{ display: 'block', padding: 16 }}>
+            <span style={{ display: 'block', fontSize: 12, fontWeight: 700, letterSpacing: '0.05em', textTransform: 'uppercase', opacity: 0.6, marginBottom: 4 }}>Case study</span>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 18, marginBottom: 4 }}>{CASE.title}</span>
+            <span style={{ display: 'block', fontSize: 14, marginBottom: 8 }}>{CASE.tagline}</span>
+            <span style={{ display: 'block', fontSize: 14, fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: 2 }}>Read the case study on mfrashad.com →</span>
+          </span>
+        </a>
         <p style={{ marginBottom: 16 }}>
           <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, known as Rashad, is an AI engineer, startup founder and keen reader. He is the co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised US$110K and is used by over 40,000 people, and he published AI research with MIT on CreativeGAN at 19. He is also a speaker with 30+ talks on AI and technology, a hackathon judge, an AI safety advocate with 40K+ followers across TikTok, Instagram, LinkedIn and X, and the founder of <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Build for Public</a>, a volunteer community that builds open-source tech for NGOs.
         </p>
