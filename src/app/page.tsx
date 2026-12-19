@@ -127,6 +127,7 @@ const jsonLd = {
   },
   creator: {
     '@type': 'Organization',
+    '@id': 'https://www.buildforpublic.com/#organization',
     name: 'Build for Public',
     url: 'https://buildforpublic.com',
   },
@@ -162,6 +163,18 @@ export default function LandingPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            name: 'Bookshelf',
+            url: 'https://bookshelf.buildforpublic.com',
+            publisher: { '@id': 'https://www.buildforpublic.com/#organization' },
+          }),
+        }}
       />
 
       {/* ── Hero ── */}

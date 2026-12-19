@@ -152,6 +152,7 @@ export default function LibraryPage() {
       {/* Literacy modal — fixed overlay, position in DOM is irrelevant */}
       {loaded && <LiteracyBanner bookCount={bookCount} />}
 
+      <h1 className="sr-only">Bookshelf library</h1>
       {/* Top nav */}
       <header className="flex items-center justify-between px-5 py-2.5 flex-wrap gap-2" style={{ background: '#fff200', borderBottom: '2px solid #000' }}>
         <div className="flex items-center gap-3 flex-wrap">

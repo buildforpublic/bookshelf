@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: PAGE_URL, type: 'profile' },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: PAGE_URL, images: ['/preview-grid.png'], type: 'profile' },
 }
 
 const jsonLd = {
@@ -63,15 +63,13 @@ export default function RashadPage() {
         />
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 40, lineHeight: 1.1, marginBottom: 8 }}>Muhammad Fathy Rashad</h1>
         <p style={{ marginBottom: 24, opacity: 0.6, fontSize: 14 }}>Rashad · AI engineer · Co-founder &amp; CTO at Cleve</p>
-        <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster. <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>More about Build for Public</a>.</p>
+        <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster.</p>
         <p style={{ marginBottom: 16 }}>
-          <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, who goes by Rashad, is an AI engineer and the
-          co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised
-          US$110K and is used by over 40,000 people. He published research with MIT on CreativeGAN at 19, has given 30+ talks
-          on AI and technology, and judges hackathons. He also makes advocacy content on AI safety for 40K+ followers across
-          TikTok, Instagram, LinkedIn and X, and founded Build for Public
-          (<a href="https://buildforpublic.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>buildforpublic.com</a>), a volunteer community that builds open-source
-          tech for NGOs and the public good.
+          <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, known as Rashad, is an AI engineer and a keen reader. He is
+          the co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised
+          US$110K and is used by over 40,000 people, and he published research with MIT on CreativeGAN at 19. He has given 30+
+          talks on AI and technology, judges hackathons, makes advocacy content on AI safety for 40K+ followers across TikTok,
+          Instagram, LinkedIn and X, and founded <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Build for Public</a>, a volunteer community that builds open-source tech for NGOs.
         </p>
         <p style={{ marginBottom: 16, display: 'flex', alignItems: 'center', gap: 12, fontSize: 14, opacity: 0.8 }}>
           Founder of{' '}

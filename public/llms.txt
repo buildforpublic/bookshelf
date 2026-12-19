@@ -1,0 +1,15 @@
+# Bookshelf
+
+> Free, open-source tool that turns your Goodreads or Hardcover reading library into a shareable poster.
+
+Bookshelf lets readers import their library from Hardcover or a Goodreads CSV, arrange their books, and export posters in square, story, wide or portrait formats. It also explains why literacy matters and points to literacy NGOs. Built by Build for Public (https://buildforpublic.com), founded by Muhammad Fathy Rashad (https://www.mfrashad.com).
+
+## Key pages
+
+- [Home](https://bookshelf.buildforpublic.com/): what Bookshelf does and sample posters
+- [Library](https://bookshelf.buildforpublic.com/library): build and export your reading poster
+- [Import from Goodreads](https://bookshelf.buildforpublic.com/import/goodreads): upload a Goodreads CSV export
+- [Import from Hardcover](https://bookshelf.buildforpublic.com/import/hardcover): sync books with a Hardcover API key
+- [Our mission](https://bookshelf.buildforpublic.com/impact): why literacy matters
+- [Give](https://bookshelf.buildforpublic.com/give): literacy NGOs you can support
+- [About Build for Public](https://bookshelf.buildforpublic.com/build-for-public): the volunteer community behind this project

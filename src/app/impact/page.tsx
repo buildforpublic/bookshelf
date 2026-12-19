@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   description:
     '773 million adults cannot read. Learn how sharing your reading poster helps raise awareness and direct support to literacy NGOs like Room to Read and Book Aid International.',
   openGraph: {
+    url: '/impact',
+    images: ['/preview-grid.png'],
     title: 'Our Mission — Bookshelf',
     description:
       '773 million adults cannot read. Here\'s the scale of the problem — and who\'s working to fix it.',
