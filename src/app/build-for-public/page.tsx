@@ -66,7 +66,7 @@ export default function BuildForPublicPage() {
           The goal is a tool the NGO keeps running itself. The last part of every project is training: volunteers teach the staff to use AI to change and maintain what was made, so nobody has to phone a developer afterwards.
         </p>
         <p style={{ marginBottom: 16 }}>
-          That is possible now because AI has made building and maintaining software cheap. A professional can put together a useful tool in 1–3 hours of volunteered time, a size of favour people say yes to.
+          That is possible now because AI has made building and maintaining software cheap. A professional can put together a useful tool in 1–3 hours of volunteered time, which is a small enough favour for most people to say yes.
         </p>
         <p style={{ marginBottom: 16 }}>
           Many NGOs and nonprofits have no tech support and can&apos;t pay agencies. Build for Public is non-commercial, and what it makes is public infrastructure, built for the people who use it.
