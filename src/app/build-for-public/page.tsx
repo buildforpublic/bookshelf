@@ -77,6 +77,7 @@ export default function BuildForPublicPage() {
           <li><a href="https://www.pocketofpink.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Pocket of Pink</a> — website for a youth-led feminist non-profit</li>
           <li><a href="https://www.titiklab.org" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>TitikLab</a> — preserving Bajau Tagunggu' kulintangan music</li>
           <li><a href="https://www.jomjelas.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Jom Jelas</a> — GE16 youth manifesto campaign site</li>
+          <li><a href="https://www.voice-nglish.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>VOICE English Initiative</a> — English-learning community in Indonesia</li>
           <li><a href="https://www.clublist.my" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Clublist</a> — directory of Malaysian communities and clubs</li>
         </ul>
         <p style={{ marginBottom: 16 }}>Bookshelf is a Build for Public project, built in public by the community.</p>
