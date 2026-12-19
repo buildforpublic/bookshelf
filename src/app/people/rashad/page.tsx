@@ -63,7 +63,7 @@ export default function RashadPage() {
         />
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 40, lineHeight: 1.1, marginBottom: 8 }}>Muhammad Fathy Rashad</h1>
         <p style={{ marginBottom: 24, opacity: 0.6, fontSize: 14 }}>Rashad · AI engineer · Co-founder &amp; CTO at Cleve</p>
-        <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster.</p>
+        <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster. <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>More about Build for Public</a>.</p>
         <p style={{ marginBottom: 16 }}>
           <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, who goes by Rashad, is an AI engineer and the
           co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised
