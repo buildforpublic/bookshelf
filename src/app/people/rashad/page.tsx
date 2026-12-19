@@ -4,9 +4,9 @@ import Link from 'next/link'
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? 'https://bookshelf.buildforpublic.com'
 const PAGE_URL = `${BASE_URL}/people/rashad`
 
-const TITLE = 'Muhammad Fathy Rashad (Rashad) | Bookshelf'
+const TITLE = 'Muhammad Fathy Rashad (Rashad) — AI Engineer & Startup Founder | Bookshelf'
 const DESCRIPTION =
-  'Muhammad Fathy Rashad (Rashad) is an AI engineer and the co-founder & CTO of Cleve. Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster.'
+  'Muhammad Fathy Rashad (Rashad) is an AI engineer, startup founder and keen reader, co-founder & CTO of Cleve.'
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -27,7 +27,8 @@ const jsonLd = {
     alternateName: ['Rashad', 'Fathy Rashad', 'mfrashad'],
     url: 'https://www.mfrashad.com',
     image: `${BASE_URL}/people/rashad.jpg`,
-    jobTitle: 'AI Engineer, Co-founder & CTO at Cleve',
+    jobTitle: 'AI engineer · Startup founder · Reader',
+    knowsAbout: ['Artificial intelligence', 'AI safety', 'Startups', 'Public speaking', 'Open-source software', 'Tech for good'],
     worksFor: { '@type': 'Organization', name: 'Cleve', url: 'https://cleve.ai' },
     sameAs: [
       'https://www.mfrashad.com',
@@ -62,14 +63,10 @@ export default function RashadPage() {
           style={{ width: 96, height: 96, borderRadius: '50%', objectFit: 'cover', marginBottom: 16 }}
         />
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 40, lineHeight: 1.1, marginBottom: 8 }}>Muhammad Fathy Rashad</h1>
-        <p style={{ marginBottom: 24, opacity: 0.6, fontSize: 14 }}>Rashad · AI engineer · Co-founder &amp; CTO at Cleve</p>
+        <p style={{ marginBottom: 24, opacity: 0.6, fontSize: 14 }}>AI engineer · Startup founder · Reader</p>
         <p style={{ marginBottom: 16 }}>Rashad made Bookshelf, a free tool that turns your reading library into a shareable poster.</p>
         <p style={{ marginBottom: 16 }}>
-          <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, known as Rashad, is an AI engineer and a keen reader. He is
-          the co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised
-          US$110K and is used by over 40,000 people, and he published research with MIT on CreativeGAN at 19. He has given 30+
-          talks on AI and technology, judges hackathons, makes advocacy content on AI safety for 40K+ followers across TikTok,
-          Instagram, LinkedIn and X, and founded <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Build for Public</a>, a volunteer community that builds open-source tech for NGOs.
+          <a href="https://www.mfrashad.com" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Muhammad Fathy Rashad</a>, known as Rashad, is an AI engineer, startup founder and keen reader. He is the co-founder &amp; CTO of Cleve (<a href="https://cleve.ai" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>cleve.ai</a>), a venture-backed startup that raised US$110K and is used by over 40,000 people, and he published AI research with MIT on CreativeGAN at 19. He is also a speaker with 30+ talks on AI and technology, a hackathon judge, an AI safety advocate with 40K+ followers across TikTok, Instagram, LinkedIn and X, and the founder of <a href="/build-for-public" style={{ textDecoration: 'underline', textUnderlineOffset: 2 }}>Build for Public</a>, a volunteer community that builds open-source tech for NGOs.
         </p>
         <p style={{ marginBottom: 16, display: 'flex', alignItems: 'center', gap: 12, fontSize: 14, opacity: 0.8 }}>
           Founder of{' '}
