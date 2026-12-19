@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     'world book day',
     'literacy',
   ],
-  authors: [{ name: 'Fathy Rashad', url: 'https://rashadcodes.com' }],
+  authors: [{ name: 'Fathy Rashad', url: 'https://www.mfrashad.com' }],
   creator: 'Fathy Rashad',
   openGraph: {
     type: 'website',

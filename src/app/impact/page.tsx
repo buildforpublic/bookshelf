@@ -234,7 +234,7 @@ export default function ImpactPage() {
             </p>
             <p style={{ fontFamily: 'var(--font-geist, sans-serif)', fontSize: 12, color: 'rgba(0,0,0,0.4)', marginTop: 20 }}>
               Built by{' '}
-              <a href="https://rashadcodes.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(0,0,0,0.5)', textDecoration: 'underline', textUnderlineOffset: 2 }}>
+              <a href="https://www.mfrashad.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(0,0,0,0.5)', textDecoration: 'underline', textUnderlineOffset: 2 }}>
                 Rashad
               </a>
               {' · '}

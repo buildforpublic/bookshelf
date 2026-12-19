@@ -129,7 +129,7 @@ Bookshelf was built on World Book Day as a free gift to readers everywhere. Ever
 
 ## Credits
 
-Built by [Fathy Rashad](https://rashadcodes.com) for [aiforgood.my](https://aiforgood.my) — a Malaysian initiative using AI to create tools that matter.
+Built by [Fathy Rashad](https://www.mfrashad.com) for [aiforgood.my](https://aiforgood.my) — a Malaysian initiative using AI to create tools that matter.
 
 ## License
 
